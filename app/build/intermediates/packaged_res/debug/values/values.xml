@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="type_sensors">
+        <item>Датчики окружающей среды</item>
+        <item>Датчики положения</item>
+        <item>Датчики состояния человека</item>
+    </string-array>
+    <string name="app_name">Мои датчики</string>
+</resources>
